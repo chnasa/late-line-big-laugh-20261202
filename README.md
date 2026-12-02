@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/chnasa/late-line-big-laugh-20261202/rank.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
 [![reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/chnasa/late-line-big-laugh-20261202/reward.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
 
-> My smartwatch counted my walk to the bus as a workout and congratulated me for so long I missed the bus it was tracking.
+> My smartwatch counted my walk to the bus as a workout and kept congratulating me until the bus left without me.
 
-A one-line excuse for being late to the office: the smartwatch that tracked the bus kept congratulating the walk for so long that its wearer missed the bus.
+A one-line excuse for being late to the office: the smartwatch kept congratulating the walk to the bus until the bus left without its wearer.
 
 ## Run it
 
